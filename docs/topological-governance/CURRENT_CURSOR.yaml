@@ -1,0 +1,30 @@
+cursor_id: "CURSOR-0078"
+status: closed
+execution_depth: standard
+work_mode_stack:
+  - mode: advance
+    step: "l8-hard-purpose-goals-definition"
+topology_slice:
+  parent_node: "governance_system"
+  child_nodes: ["L8 hard purpose goals", "L8 concrete completion targets", "L8 hard content minimums", "L8 autonomous pressure target", "L8 audio ui placeholder target", "L8 release candidate target"]
+  changed_edges: ["governance rules add concrete hard purpose goals under L8 Complete Game Envelope", "PROJECT_TOPOLOGY records numeric L8 target minimums for future implementation cursors", "L8_COMPLETE_GAME_OK must report the hard purpose matrix before L8 can be claimed achieved"]
+allowed_workset:
+  editable_files:
+    - "docs/topological-governance/CURRENT_CURSOR.yaml"
+    - "docs/topological-governance/GOVERNANCE_RULES.md"
+    - "docs/topological-governance/PROJECT_TOPOLOGY.md"
+    - "docs/topological-governance/TOPOLOGY_TASK_CARD.md"
+    - "docs/topological-governance/TOPOLOGY_CLOSEOUT.md"
+    - "docs/topological-governance/topology-ledger.ndjson"
+  readonly_files: ["src/core/campaign.rs", "src/core/engine.rs", "src/bin/l7_campaign_smoke.rs", "tools/run-l7-campaign.ps1", "docs/topological-governance/AI_START_PROMPT.md", "topology-ledger.ndjson"]
+forbidden_operations:
+  - "sibling_direct_dependency_without_release_transition_exception"
+  - "scope_expansion_without_cursor_update"
+gates:
+  - "check-topological-governance.ps1 -ProjectRoot . -Strict ok"
+  - "check-topology-cursor.ps1 -ProjectRoot . ok"
+  - "check-topology-ledger.ps1 -ProjectRoot . ok"
+  - "check-forbidden-sibling-edges.ps1 -ProjectRoot . ok"
+closeout_required: true
+next_action: "open implementation cursor for L8 hard-purpose delivery slices; begin with l8_complete_game_smoke hard purpose matrix, content catalog audit, strategic pressure evidence, audio/UI placeholder manifest, complete persistence checkpoints, and release readiness report"
+handoff_notes: "CURSOR-0078 turns L8 from a broad complete-game envelope into concrete hard goals: victory and failure paths, 30-minute human target, 40-event automated transcript, three-act structure, 12 strategic turns, content minimums, survival/economy pressure, UI/audio placeholder discipline, five save point classes, and release readiness."

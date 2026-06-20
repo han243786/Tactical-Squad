@@ -1,0 +1,146 @@
+//! 装备模板 — 按深度解锁。纯数据表。
+
+pub struct EquipmentTemplate {
+    pub name: &'static str,
+    pub min_depth: u32,
+    pub atk: i32,
+    pub def: i32,
+    pub hp: i32,
+    pub slot: &'static str, // weapon/armor/accessory
+    pub description: &'static str,
+}
+
+pub fn table() -> &'static [EquipmentTemplate] {
+    &[
+        // 深度 1-3
+        EquipmentTemplate {
+            name: "锈剑",
+            min_depth: 1,
+            atk: 5,
+            def: 0,
+            hp: 0,
+            slot: "weapon",
+            description: "勉强能用的旧剑",
+        },
+        EquipmentTemplate {
+            name: "皮甲",
+            min_depth: 1,
+            atk: 0,
+            def: 3,
+            hp: 10,
+            slot: "armor",
+            description: "轻便皮制护甲",
+        },
+        EquipmentTemplate {
+            name: "力量戒指",
+            min_depth: 1,
+            atk: 3,
+            def: 2,
+            hp: 5,
+            slot: "accessory",
+            description: "微弱的魔力",
+        },
+        // 深度 4-6
+        EquipmentTemplate {
+            name: "精钢剑",
+            min_depth: 4,
+            atk: 12,
+            def: 0,
+            hp: 0,
+            slot: "weapon",
+            description: "锻造精良的利剑",
+        },
+        EquipmentTemplate {
+            name: "链甲",
+            min_depth: 4,
+            atk: 0,
+            def: 8,
+            hp: 25,
+            slot: "armor",
+            description: "铁环编织的护甲",
+        },
+        EquipmentTemplate {
+            name: "敏捷戒指",
+            min_depth: 4,
+            atk: 5,
+            def: 5,
+            hp: 10,
+            slot: "accessory",
+            description: "提升反应速度",
+        },
+        EquipmentTemplate {
+            name: "法师袍",
+            min_depth: 4,
+            atk: 8,
+            def: 2,
+            hp: 15,
+            slot: "armor",
+            description: "附有微弱魔力",
+        },
+        EquipmentTemplate {
+            name: "长弓",
+            min_depth: 4,
+            atk: 10,
+            def: 0,
+            hp: 0,
+            slot: "weapon",
+            description: "精准的远程武器",
+        },
+        // 深度 7-9
+        EquipmentTemplate {
+            name: "秘银剑",
+            min_depth: 7,
+            atk: 20,
+            def: 0,
+            hp: 0,
+            slot: "weapon",
+            description: "轻如羽毛,利如剃刀",
+        },
+        EquipmentTemplate {
+            name: "板甲",
+            min_depth: 7,
+            atk: 0,
+            def: 15,
+            hp: 50,
+            slot: "armor",
+            description: "全身钢板护甲",
+        },
+        EquipmentTemplate {
+            name: "守护戒指",
+            min_depth: 7,
+            atk: 8,
+            def: 10,
+            hp: 20,
+            slot: "accessory",
+            description: "古老守护之力",
+        },
+        EquipmentTemplate {
+            name: "巫师帽",
+            min_depth: 7,
+            atk: 12,
+            def: 4,
+            hp: 20,
+            slot: "accessory",
+            description: "增强法术感知",
+        },
+        EquipmentTemplate {
+            name: "十字弩",
+            min_depth: 7,
+            atk: 16,
+            def: 0,
+            hp: 0,
+            slot: "weapon",
+            description: "机械精密的杀器",
+        },
+        // 深度 10
+        EquipmentTemplate {
+            name: "深渊之刃",
+            min_depth: 10,
+            atk: 35,
+            def: 8,
+            hp: 30,
+            slot: "weapon",
+            description: "Boss掉落-传说",
+        },
+    ]
+}

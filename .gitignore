@@ -1,0 +1,13 @@
+/target
+# 治理账本（运行时产生，但首次为空模板需提交）
+# topology-ledger.ndjson 需提交
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
